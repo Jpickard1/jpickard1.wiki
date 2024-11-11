@@ -64,7 +64,7 @@ The following resources guide my development practices and uphold the quality of
     Code complexity is inversely related to the number of indentations required.
 ```
 
-- Avoid Boolean passing arguments.
+- Avoid passing Boolean arguments.
 
 --- 
 
