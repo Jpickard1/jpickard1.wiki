@@ -33,14 +33,25 @@ The following resources guide my development practices and uphold the quality of
 
 ## Additional Resources
 
+### Quick References
+
 - **[Matlab Style Guide Cheat Sheet](https://drive.google.com/file/d/1zq1TdUfhmnglk0In5zAE5_r3d-ziVagY/view?usp=sharing)**: A one page style guide for writing in MATLAB
+
+- **Git Cheat Sheets**: [V1](https://training.github.com/downloads/github-git-cheat-sheet.pdf), [V2](https://education.github.com/git-cheat-sheet-education.pdf)
+
+### Books
+
+- **[SCRUM](https://drive.google.com/file/d/1fqmNmZxQrbhgBRp3fPgMyFtryAai5aMo/view?usp=sharing)** by Jeff Sutherland  
+  Although uncommon for research software & teams, scrum offers a structured approach to collaboration, clear priorities, and iterative progress — a practice I highly value and try to use.
+
+- **[Clean Code A Handbook of Agile Software Craftsmanship](https://drive.google.com/file/d/1fB1jvhj6wrw80uwEbqxgBR0NCUXXct7G/view?usp=sharing)** by Robert C. Martin and friends
+
+### Other
 
 - **[Minimizing Software Complexity](https://www.youtube.com/watch?app=desktop&v=d6PG6xdoU4c)**:  
 ```
     Code complexity is inversely related to the number of indentations required.
 ```
-
-- **Git Cheat Sheets**: [V1](https://training.github.com/downloads/github-git-cheat-sheet.pdf), [V2](https://education.github.com/git-cheat-sheet-education.pdf)
 
 --- 
 
