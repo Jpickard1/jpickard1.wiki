@@ -2,6 +2,17 @@
 
 I strive to create **readable, reusable, and maintainable research software**. I believe in **documentation-driven development** and **lean coding principles**, where a clear focus on research objectives drives every stage of development.
 
+<blockquote style="text-align: right;">
+"Any fool can write code that a computer can understand.<br>
+Good programmers write code that humans can understand."<br>
+                                    — <em>Martin Fowler</em>
+</blockquote>
+
+Effective software standards are built on meaningful conventions. The best code follows rules that emphasize clarity and structure, helping both developers and users understand and contribute to the project. Like language, these conventions should evolve over time and adapt to different teams or projects.
+
+While my specific style may vary between projects, I aim to follow these core principles and guidelines:
+
+
 ### Key Principles
 
 To ensure my software is robust and user-friendly, I adhere to the following principles:
