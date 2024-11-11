@@ -40,6 +40,10 @@ The following resources guide my development practices and uphold the quality of
     Code complexity is inversely related to the number of indentations required.
 ```
 
+- **[Github Cheat Sheet](https://training.github.com/downloads/github-git-cheat-sheet.pdf)**
+
+- **[Git Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf)
+
 --- 
 
 This approach enables me to develop software that not only meets research needs but is also accessible and easy for others to extend and maintain.
