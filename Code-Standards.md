@@ -53,6 +53,8 @@ The following resources guide my development practices and uphold the quality of
     Code complexity is inversely related to the number of indentations required.
 ```
 
+- Avoid Boolean passing arguments.
+
 --- 
 
 This approach enables me to develop software that not only meets research needs but is also accessible and easy for others to extend and maintain.
