@@ -60,9 +60,14 @@ The following resources guide my development practices and uphold the quality of
 ### Other
 
 - **[Minimizing Software Complexity](https://www.youtube.com/watch?app=desktop&v=d6PG6xdoU4c)**:  
-```
+<blockquote style="text-align: right;">
     Code complexity is inversely related to the number of indentations required.
-```
+</blockquote>
+
+- Refactoring:
+<blockquote style="text-align: right;">
+    Leave the campground cleaner than you found it
+</blockquote>
 
 - Avoid passing Boolean arguments.
 
