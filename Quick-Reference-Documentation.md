@@ -1,10 +1,8 @@
-# Documentation Engines
-- [Sphinx](https://www.sphinx-doc.org/_/downloads/en/master/pdf/)
+# Documentation and Style Guides
+- Writing documentation: [Sphinx](https://www.sphinx-doc.org/_/downloads/en/master/pdf/)
+- Writing code: [PEP8](https://peps.python.org/pep-0008/)
 
 # Bioinformatics Packages
-## Single Cell
-- [AnnData](https://anndata.readthedocs.io/en/stable/)
-- [Scanpy](https://scanpy.readthedocs.io/en/stable/#)
-
-## Hi-C
-- [Cooler](https://cooler.readthedocs.io/_/downloads/en/latest/pdf/)
+- Single cell: [AnnData](https://anndata.readthedocs.io/en/stable/)
+- Single cell: [Scanpy](https://scanpy.readthedocs.io/en/stable/#)
+- Hi-C: [Cooler](https://cooler.readthedocs.io/_/downloads/en/latest/pdf/)
