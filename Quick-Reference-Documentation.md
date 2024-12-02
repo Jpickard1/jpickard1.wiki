@@ -10,3 +10,8 @@
 - Single cell: [AnnData](https://anndata.readthedocs.io/en/stable/)
 - Single cell: [Scanpy](https://scanpy.readthedocs.io/en/stable/#)
 - Hi-C: [Cooler](https://cooler.readthedocs.io/_/downloads/en/latest/pdf/)
+
+# Michigan Compute Resources:
+- [Spark on Great Lakes](https://github.com/umich-arc/spark-on-hpc)
+- [Great Lakes & Slurm](https://github.com/SchlossLab/Great_Lakes_SLURM)
+- [Docker Docs.](https://github.com/umich-arc/umitsm16-docker)
