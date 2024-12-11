@@ -74,6 +74,8 @@ The following resources guide my development practices and uphold the quality of
 
 - Avoid passing Boolean arguments.
 
+- [List of emojis for GitHub commit messages](https://gist.github.com/georgekrax/dfeb283f714c722ca28b4e98ada29d1c)
+
 --- 
 
 This approach enables me to develop software that not only meets research needs but is also accessible and easy for others to extend and maintain.
