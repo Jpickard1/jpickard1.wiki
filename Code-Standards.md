@@ -44,6 +44,11 @@ The following resources guide my development practices and uphold the quality of
 
 ## Additional Resources
 
+### Naming Conventions
+
+- ‘n<var>’ number or size of ‘bar’
+- ‘i<var>’ counter or index of the other element in ‘var’
+
 ### Quick References
 
 - **[Matlab Style Guide Cheat Sheet](https://drive.google.com/file/d/1zq1TdUfhmnglk0In5zAE5_r3d-ziVagY/view?usp=sharing)**: A one page style guide for writing in MATLAB
