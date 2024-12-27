@@ -46,8 +46,8 @@ The following resources guide my development practices and uphold the quality of
 
 ### Naming Conventions
 
-- ‘n<var>’ number or size of ‘bar’
-- ‘i<var>’ counter or index of the other element in ‘var’
+- `n<var>` number or size of ‘bar’
+- `i<var>` counter or index of the other element in ‘var’
 
 ### Quick References
 
