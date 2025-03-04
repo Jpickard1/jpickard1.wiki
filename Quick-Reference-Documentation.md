@@ -18,3 +18,4 @@
 
 # Great Functions:
 - Building AnnData Objects from GEO: read_10x_mtx
+- `du -d 1 -h` find memory utilization of directories
